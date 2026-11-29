@@ -297,5 +297,77 @@
   "previous": "",
   "day": "2026-11-26",
   "stamp": "20261122T065753Z"
+ },
+ "93900520c5c61651ca94@redfolder": {
+  "title": "ISM Manufacturing PMI",
+  "country": "USD",
+  "impact": "Medium",
+  "start": "2026-12-01T15:00:00+00:00",
+  "forecast": "55.2",
+  "previous": "55.5",
+  "stamp": "20261129T103202Z"
+ },
+ "a7a7bc0dd842b5c6bf0a@redfolder": {
+  "title": "JOLTS Job Openings",
+  "country": "USD",
+  "impact": "Medium",
+  "start": "2026-12-01T15:00:00+00:00",
+  "forecast": "7.49M",
+  "previous": "7.52M",
+  "stamp": "20261129T103202Z"
+ },
+ "37a64b02bc96ad5ec6a5@redfolder": {
+  "title": "ISM Services PMI",
+  "country": "USD",
+  "impact": "Medium",
+  "start": "2026-12-03T15:00:00+00:00",
+  "forecast": "54.6",
+  "previous": "54.5",
+  "stamp": "20261129T103202Z"
+ },
+ "a21ea861587ec648b404@redfolder": {
+  "title": "Average Hourly Earnings m/m",
+  "country": "USD",
+  "impact": "High",
+  "start": "2026-12-04T13:30:00+00:00",
+  "forecast": "0.3%",
+  "previous": "0.4%",
+  "stamp": "20261129T103202Z"
+ },
+ "337b3ed70c66e6fa02b7@redfolder": {
+  "title": "Non-Farm Employment Change",
+  "country": "USD",
+  "impact": "High",
+  "start": "2026-12-04T13:30:00+00:00",
+  "forecast": "92K",
+  "previous": "165K",
+  "stamp": "20261129T103202Z"
+ },
+ "786fa356077a3729c715@redfolder": {
+  "title": "Unemployment Rate",
+  "country": "USD",
+  "impact": "High",
+  "start": "2026-12-04T13:30:00+00:00",
+  "forecast": "4.1%",
+  "previous": "4.1%",
+  "stamp": "20261129T103202Z"
+ },
+ "f6481a48cc1ecfa33546@redfolder": {
+  "title": "Prelim UoM Consumer Sentiment",
+  "country": "USD",
+  "impact": "Medium",
+  "start": "2026-12-04T15:00:00+00:00",
+  "forecast": "53.1",
+  "previous": "51.0",
+  "stamp": "20261129T103202Z"
+ },
+ "7d0110150aaa91e08e49@redfolder": {
+  "title": "Prelim UoM Inflation Expectations",
+  "country": "USD",
+  "impact": "Medium",
+  "start": "2026-12-04T15:00:00+00:00",
+  "forecast": "",
+  "previous": "4.3%",
+  "stamp": "20261129T103202Z"
  }
 }
