@@ -303,18 +303,18 @@
   "country": "USD",
   "impact": "Medium",
   "start": "2026-12-01T15:00:00+00:00",
-  "forecast": "55.2",
+  "forecast": "55.0",
   "previous": "55.5",
-  "stamp": "20261129T103202Z"
+  "stamp": "20261201T022207Z"
  },
  "a7a7bc0dd842b5c6bf0a@redfolder": {
   "title": "JOLTS Job Openings",
   "country": "USD",
   "impact": "Medium",
   "start": "2026-12-01T15:00:00+00:00",
-  "forecast": "7.49M",
+  "forecast": "7.44M",
   "previous": "7.52M",
-  "stamp": "20261129T103202Z"
+  "stamp": "20261201T022207Z"
  },
  "37a64b02bc96ad5ec6a5@redfolder": {
   "title": "ISM Services PMI",
@@ -339,9 +339,9 @@
   "country": "USD",
   "impact": "High",
   "start": "2026-12-04T13:30:00+00:00",
-  "forecast": "92K",
+  "forecast": "94K",
   "previous": "165K",
-  "stamp": "20261129T103202Z"
+  "stamp": "20261201T022207Z"
  },
  "786fa356077a3729c715@redfolder": {
   "title": "Unemployment Rate",
@@ -357,9 +357,9 @@
   "country": "USD",
   "impact": "Medium",
   "start": "2026-12-04T15:00:00+00:00",
-  "forecast": "53.1",
+  "forecast": "53.4",
   "previous": "51.0",
-  "stamp": "20261129T103202Z"
+  "stamp": "20261201T022207Z"
  },
  "7d0110150aaa91e08e49@redfolder": {
   "title": "Prelim UoM Inflation Expectations",
