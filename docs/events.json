@@ -369,5 +369,86 @@
   "forecast": "",
   "previous": "4.3%",
   "stamp": "20261129T103202Z"
+ },
+ "c810ddec7cf8e0e22f4c@redfolder": {
+  "title": "Federal Funds Rate",
+  "country": "USD",
+  "impact": "High",
+  "start": "2026-12-09T19:00:00+00:00",
+  "forecast": "4.25%",
+  "previous": "4.00%",
+  "stamp": "20261206T120316Z"
+ },
+ "2c86bb774b080a11d13a@redfolder": {
+  "title": "FOMC Economic Projections",
+  "country": "USD",
+  "impact": "High",
+  "start": "2026-12-09T19:00:00+00:00",
+  "forecast": "",
+  "previous": "",
+  "stamp": "20261206T120316Z"
+ },
+ "e8cd9267fe9b2a309041@redfolder": {
+  "title": "FOMC Statement",
+  "country": "USD",
+  "impact": "High",
+  "start": "2026-12-09T19:00:00+00:00",
+  "forecast": "",
+  "previous": "",
+  "stamp": "20261206T120316Z"
+ },
+ "617a8ec2e2c2f89336c8@redfolder": {
+  "title": "FOMC Press Conference",
+  "country": "USD",
+  "impact": "High",
+  "start": "2026-12-09T19:30:00+00:00",
+  "forecast": "",
+  "previous": "",
+  "stamp": "20261206T120316Z"
+ },
+ "18b5761ca5a73d866aee@redfolder": {
+  "title": "Core CPI m/m",
+  "country": "USD",
+  "impact": "High",
+  "start": "2026-12-10T13:30:00+00:00",
+  "forecast": "0.2%",
+  "previous": "0.3%",
+  "stamp": "20261206T120316Z"
+ },
+ "ee5042b6055cc42c1d11@redfolder": {
+  "title": "Core CPI y/y",
+  "country": "USD",
+  "impact": "High",
+  "start": "2026-12-10T13:30:00+00:00",
+  "forecast": "2.9%",
+  "previous": "2.6%",
+  "stamp": "20261206T120316Z"
+ },
+ "99c94f91ae71e203e09a@redfolder": {
+  "title": "CPI m/m",
+  "country": "USD",
+  "impact": "High",
+  "start": "2026-12-10T13:30:00+00:00",
+  "forecast": "-0.1%",
+  "previous": "0.4%",
+  "stamp": "20261206T120316Z"
+ },
+ "0415c1a1e41842c298df@redfolder": {
+  "title": "CPI y/y",
+  "country": "USD",
+  "impact": "High",
+  "start": "2026-12-10T13:30:00+00:00",
+  "forecast": "3.7%",
+  "previous": "3.7%",
+  "stamp": "20261206T120316Z"
+ },
+ "a68d6f1d505768a3a007@redfolder": {
+  "title": "FOMC Member Waller Speaks",
+  "country": "USD",
+  "impact": "Medium",
+  "start": "2026-12-11T19:00:00+00:00",
+  "forecast": "",
+  "previous": "",
+  "stamp": "20261206T120316Z"
  }
 }
