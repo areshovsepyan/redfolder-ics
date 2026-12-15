@@ -474,9 +474,9 @@
   "country": "USD",
   "impact": "High",
   "start": "2026-12-15T13:30:00+00:00",
-  "forecast": "-0.2%",
+  "forecast": "-0.1%",
   "previous": "0.3%",
-  "stamp": "20261213T100033Z"
+  "stamp": "20261215T140132Z"
  },
  "c25468f3e8ab2c88647e@redfolder": {
   "title": "Core Retail Sales m/m",
@@ -501,9 +501,9 @@
   "country": "USD",
   "impact": "Medium",
   "start": "2026-12-17T13:30:00+00:00",
-  "forecast": "11.8",
+  "forecast": "12.3",
   "previous": "6.3",
-  "stamp": "20261213T100033Z"
+  "stamp": "20261215T140132Z"
  },
  "ef8d6d18136c56719983@redfolder": {
   "title": "Revised UoM Consumer Sentiment",

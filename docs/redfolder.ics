@@ -816,11 +816,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8029f95e0d9bb706ae96@redfolder
-DTSTAMP:20261213T100033Z
+DTSTAMP:20261215T140132Z
 DTSTART:20261215T133000Z
 DTEND:20261215T134500Z
 SUMMARY:🟥 PPI m/m
-DESCRIPTION:Forecast: -0.2%\nPrevious: 0.3%\nSource: Forex Factory (High im
+DESCRIPTION:Forecast: -0.1%\nPrevious: 0.3%\nSource: Forex Factory (High im
  pact)
 URL:https://www.forexfactory.com/calendar
 TRANSP:TRANSPARENT
@@ -864,11 +864,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ad5caa80226ec84b7f05@redfolder
-DTSTAMP:20261213T100033Z
+DTSTAMP:20261215T140132Z
 DTSTART:20261217T133000Z
 DTEND:20261217T134500Z
 SUMMARY:🟧 Philly Fed Manufacturing Index
-DESCRIPTION:Forecast: 11.8\nPrevious: 6.3\nSource: Forex Factory (Medium im
+DESCRIPTION:Forecast: 12.3\nPrevious: 6.3\nSource: Forex Factory (Medium im
  pact)
 URL:https://www.forexfactory.com/calendar
 TRANSP:TRANSPARENT
