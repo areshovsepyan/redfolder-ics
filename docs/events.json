@@ -1,22 +1,4 @@
 {
- "b3aefc074d295945ce79@redfolder": {
-  "title": "JOLTS Job Openings",
-  "country": "USD",
-  "impact": "Medium",
-  "start": "2026-11-03T15:00:00+00:00",
-  "forecast": "7.15M",
-  "previous": "7.08M",
-  "stamp": "20261105T181157Z"
- },
- "01aafeb0f8fe94a7c294@redfolder": {
-  "title": "Congressional Elections",
-  "country": "USD",
-  "impact": "High",
-  "start": "2026-11-03T15:16:00+00:00",
-  "forecast": "",
-  "previous": "",
-  "stamp": "20261105T181157Z"
- },
  "fcb2253c02b3ac6fa402@redfolder": {
   "title": "ISM Services PMI",
   "country": "USD",
