@@ -1,13 +1,4 @@
 {
- "0818e682ff4f0ad72255@redfolder": {
-  "title": "Unemployment Claims",
-  "country": "USD",
-  "impact": "Medium",
-  "start": "2026-11-05T13:30:00+00:00",
-  "forecast": "197K",
-  "previous": "194K",
-  "stamp": "20261105T181157Z"
- },
  "53f8f776c0c0a4e88461@redfolder": {
   "title": "Average Hourly Earnings m/m",
   "country": "USD",
