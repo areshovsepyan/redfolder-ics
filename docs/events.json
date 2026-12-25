@@ -1,31 +1,4 @@
 {
- "7c8c4dd723fce9bbc8df@redfolder": {
-  "title": "FOMC Member Waller Speaks",
-  "country": "USD",
-  "impact": "Medium",
-  "start": "2026-11-10T09:00:00+00:00",
-  "forecast": "",
-  "previous": "",
-  "stamp": "20261108T102955Z"
- },
- "fb35138dca632d229b8e@redfolder": {
-  "title": "Core CPI m/m",
-  "country": "USD",
-  "impact": "High",
-  "start": "2026-11-10T13:30:00+00:00",
-  "forecast": "0.2%",
-  "previous": "0.3%",
-  "stamp": "20261108T102955Z"
- },
- "f45ea02886569a925730@redfolder": {
-  "title": "CPI m/m",
-  "country": "USD",
-  "impact": "High",
-  "start": "2026-11-10T13:30:00+00:00",
-  "forecast": "0.3%",
-  "previous": "0.6%",
-  "stamp": "20261108T102955Z"
- },
  "13c482f5cc762536d3fe@redfolder": {
   "title": "Bank Holiday",
   "country": "USD",
