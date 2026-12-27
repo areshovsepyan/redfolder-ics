@@ -441,5 +441,24 @@
   "previous": "",
   "day": "2026-12-25",
   "stamp": "20261220T062837Z"
+ },
+ "b434a344d81fc4fc16b6@redfolder": {
+  "title": "FOMC Meeting Minutes",
+  "country": "USD",
+  "impact": "High",
+  "start": "2026-12-30T19:00:00+00:00",
+  "forecast": "",
+  "previous": "",
+  "stamp": "20261227T085558Z"
+ },
+ "a779e00e53dd55119920@redfolder": {
+  "title": "Bank Holiday",
+  "country": "USD",
+  "impact": "Holiday",
+  "start": "2027-01-01T13:00:00+00:00",
+  "forecast": "",
+  "previous": "",
+  "day": "2027-01-01",
+  "stamp": "20261227T085558Z"
  }
 }
