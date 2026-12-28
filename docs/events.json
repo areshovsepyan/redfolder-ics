@@ -1,22 +1,4 @@
 {
- "c50148be2a2401b016c9@redfolder": {
-  "title": "Core PPI m/m",
-  "country": "USD",
-  "impact": "High",
-  "start": "2026-11-13T13:30:00+00:00",
-  "forecast": "0.3%",
-  "previous": "0.7%",
-  "stamp": "20261108T102955Z"
- },
- "a57109d88311699b2e41@redfolder": {
-  "title": "PPI m/m",
-  "country": "USD",
-  "impact": "High",
-  "start": "2026-11-13T13:30:00+00:00",
-  "forecast": "0.4%",
-  "previous": "1.3%",
-  "stamp": "20261108T102955Z"
- },
  "9ed810865c75494f4e9e@redfolder": {
   "title": "Fed Chairman Warsh Speaks",
   "country": "USD",
@@ -432,6 +414,15 @@
   "previous": "",
   "day": "2026-12-25",
   "stamp": "20261220T062837Z"
+ },
+ "78803b105ce805c4e0bc@redfolder": {
+  "title": "President Trump Speaks",
+  "country": "USD",
+  "impact": "Medium",
+  "start": "2026-12-28T14:30:00+00:00",
+  "forecast": "",
+  "previous": "",
+  "stamp": "20261228T205114Z"
  },
  "b434a344d81fc4fc16b6@redfolder": {
   "title": "FOMC Meeting Minutes",
